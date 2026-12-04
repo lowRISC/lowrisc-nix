@@ -47,7 +47,7 @@ in
       z3
     ];
 
-    postPatch = lib.optionalString stdenv.isDarwin ''
+    postPatch = lib.optionalString stdenv.hostPlatform.isDarwin ''
       # If LTO is enabled, LLVM bitcode is produced and linking produces unrecognized file error.
       substituteInPlace Makefile --replace-fail " -flto=auto" ""
     '';

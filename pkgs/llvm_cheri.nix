@@ -32,7 +32,7 @@ stdenv.mkDerivation rec {
       lld
       python3
     ]
-    ++ lib.optionals (!stdenv.isDarwin) [autoPatchelfHook];
+    ++ lib.optionals (!stdenv.hostPlatform.isDarwin) [autoPatchelfHook];
 
   buildInputs = [
     zlib
