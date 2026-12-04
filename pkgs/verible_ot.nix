@@ -53,7 +53,7 @@ verible.override (prev: {
         meta =
           args.meta
           // {
-            broken = stdenv.isDarwin;
+            broken = stdenv.hostPlatform.isDarwin;
           };
       });
 })
