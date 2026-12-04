@@ -36,6 +36,8 @@
   verilator_5_048 = pkgs.callPackage ./verilator_5_048.nix {};
   verilator_5_050 = pkgs.callPackage ./verilator_5_050.nix {};
   verilator_5_054 = pkgs.callPackage ./verilator_5_054.nix {};
+  # UVM library for compiling UVM testbenches with Verilator, as UVM_HOME.
+  uvm_verilator = pkgs.callPackage ./uvm_verilator.nix {};
 
   # CHERI
   llvm_cheri = pkgs.callPackage ./llvm_cheri.nix {};
